@@ -1,1 +1,1 @@
-See [contributing.kleros.io](contributing.kleros.io).
+See [contributing.kleros.io](https://contributing.kleros.io).
